@@ -44,11 +44,10 @@
 
 ## Публичный репозиторий и сдача
 
-- [Репозиторий GitHub](https://github.com/Timofey0011-anchous/lightkeeper-devsecops).
-- [Граф веток GitHub Network](https://github.com/Timofey0011-anchous/lightkeeper-devsecops/network).
-- [Все ветки](https://github.com/Timofey0011-anchous/lightkeeper-devsecops/branches).
-- [История main](https://github.com/Timofey0011-anchous/lightkeeper-devsecops/commits/main/).
-- [Коммит разрешения конфликта](https://github.com/Timofey0011-anchous/lightkeeper-devsecops/commit/268cdb7ff02107b1f443735139b911326d09afec).
+- [Репозиторий GitHub](https://github.com/Timofey0011-anchous/lightkeeper-git).
+- [Граф веток GitHub Network](https://github.com/Timofey0011-anchous/lightkeeper-git/network).
+- [Все ветки](https://github.com/Timofey0011-anchous/lightkeeper-git/branches).
+- [История main](https://github.com/Timofey0011-anchous/lightkeeper-git/commits/main/).
+- [Коммит разрешения конфликта](https://github.com/Timofey0011-anchous/lightkeeper-git/commit/268cdb7ff02107b1f443735139b911326d09afec).
 
-На графе к этой контрольной относятся пять веток. В `final-project` проект
-продолжается уже после контрольной по Git.
+На графе видны четыре рабочие ветки и их слияния в `main`.
